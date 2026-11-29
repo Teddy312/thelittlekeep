@@ -1,11 +1,11 @@
 {
-  "code": 14,
-  "name": "0.6.0",
+  "code": 15,
+  "name": "0.7.0",
   "notes": {
-    "en": "Big update: your keep grows into a castle with every defender slot and room, defenders get a new look at every star with 8 Divine forms at 7★, level caps grow with stars, and a new mailbox for gifts.",
-    "nl": "Grote update: je burcht groeit uit tot een kasteel met elke verdedigersplek en kamer, verdedigers krijgen bij elke ster een nieuw uiterlijk met 8 Goddelijke vormen op 7★, levelplafonds groeien mee met sterren en een nieuwe brievenbus voor cadeaus.",
-    "de": "Großes Update: Deine Burg wächst mit jedem Verteidigerplatz und Raum zu einem Schloss, Verteidiger bekommen mit jedem Stern ein neues Aussehen mit 8 göttlichen Formen bei 7★, Levelgrenzen wachsen mit Sternen und ein neuer Briefkasten für Geschenke.",
-    "fr": "Grosse mise à jour : ton donjon devient un château à chaque emplacement de défenseur et chaque salle, les défenseurs changent d'apparence à chaque étoile avec 8 formes divines à 7★, les plafonds de niveau augmentent avec les étoiles et une nouvelle boîte aux lettres pour les cadeaux.",
-    "es": "Gran actualización: tu torreón se convierte en un castillo con cada puesto de defensor y cada sala, los defensores cambian de aspecto en cada estrella con 8 formas divinas a 7★, los límites de nivel crecen con las estrellas y un nuevo buzón para regalos."
+    "en": "Big update: Boss Lairs with 21 relics to level up, spare copies, Transcendence and the Divine 7th star, 4 new Mythic defenders, crown skills, battle speed up to 15x, new visitors and land rules, a weekly push leaderboard and offline battles that climb waves.",
+    "nl": "Grote update: Bazenholen met 21 relikwieën om sterker te maken, reservekopieën, Transcendentie en de goddelijke 7e ster, 4 nieuwe mythische verdedigers, kroonvaardigheden, gevechtssnelheid tot 15x, nieuwe bezoekers en landregels, een wekelijks klassement en offline gevechten die golven klimmen.",
+    "de": "Großes Update: Bossverstecke mit 21 Relikten zum Verbessern, Ersatzkopien, Transzendenz und der göttliche 7. Stern, 4 neue mythische Verteidiger, Kronenfähigkeiten, Kampftempo bis 15x, neue Besucher und Landregeln, eine wöchentliche Bestenliste und Offline-Kämpfe, die Wellen aufsteigen.",
+    "fr": "Grosse mise à jour : Repaires de boss avec 21 reliques à améliorer, copies de réserve, Transcendance et la 7e étoile divine, 4 nouveaux défenseurs mythiques, compétences de couronne, vitesse de combat jusqu'à 15x, nouveaux visiteurs et règles des terres, un classement hebdomadaire et des combats hors ligne qui gravissent les vagues.",
+    "es": "Gran actualización: Guaridas de jefes con 21 reliquias para mejorar, copias de reserva, Trascendencia y la 7.ª estrella divina, 4 nuevos defensores míticos, habilidades de corona, velocidad de combate hasta 15x, nuevos visitantes y reglas de tierras, una clasificación semanal y batallas sin conexión que suben oleadas."
   }
 }
