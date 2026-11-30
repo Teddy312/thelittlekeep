@@ -1,11 +1,11 @@
 {
-  "code": 15,
-  "name": "0.7.0",
+  "code": 16,
+  "name": "0.7.1",
   "notes": {
-    "en": "Big update: Boss Lairs with 21 relics to level up, spare copies, Transcendence and the Divine 7th star, 4 new Mythic defenders, crown skills, battle speed up to 15x, new visitors and land rules, a weekly push leaderboard and offline battles that climb waves.",
-    "nl": "Grote update: Bazenholen met 21 relikwieën om sterker te maken, reservekopieën, Transcendentie en de goddelijke 7e ster, 4 nieuwe mythische verdedigers, kroonvaardigheden, gevechtssnelheid tot 15x, nieuwe bezoekers en landregels, een wekelijks klassement en offline gevechten die golven klimmen.",
-    "de": "Großes Update: Bossverstecke mit 21 Relikten zum Verbessern, Ersatzkopien, Transzendenz und der göttliche 7. Stern, 4 neue mythische Verteidiger, Kronenfähigkeiten, Kampftempo bis 15x, neue Besucher und Landregeln, eine wöchentliche Bestenliste und Offline-Kämpfe, die Wellen aufsteigen.",
-    "fr": "Grosse mise à jour : Repaires de boss avec 21 reliques à améliorer, copies de réserve, Transcendance et la 7e étoile divine, 4 nouveaux défenseurs mythiques, compétences de couronne, vitesse de combat jusqu'à 15x, nouveaux visiteurs et règles des terres, un classement hebdomadaire et des combats hors ligne qui gravissent les vagues.",
-    "es": "Gran actualización: Guaridas de jefes con 21 reliquias para mejorar, copias de reserva, Trascendencia y la 7.ª estrella divina, 4 nuevos defensores míticos, habilidades de corona, velocidad de combate hasta 15x, nuevos visitantes y reglas de tierras, una clasificación semanal y batallas sin conexión que suben oleadas."
+    "en": "Small update: completing all daily quests now gives an extra Boss Lair key, Awakening Stones are gone (their rewards pay crowns), and the old developer options were removed.",
+    "nl": "Kleine update: alle dagelijkse opdrachten voltooien geeft nu een extra sleutel voor de Bazenholen, Ontwakingsstenen zijn verdwenen (hun beloningen geven kronen) en de oude ontwikkelaarsopties zijn verwijderd.",
+    "de": "Kleines Update: Wer alle täglichen Aufgaben schafft, bekommt jetzt einen zusätzlichen Schlüssel für die Bossverstecke, Erweckungssteine sind weg (ihre Belohnungen zahlen Kronen) und die alten Entwickleroptionen wurden entfernt.",
+    "fr": "Petite mise à jour : terminer toutes les quêtes du jour donne maintenant une clé de Repaire de boss en plus, les Pierres d'éveil disparaissent (leurs récompenses donnent des couronnes) et les anciennes options de développeur ont été retirées.",
+    "es": "Pequeña actualización: completar todas las misiones diarias ahora da una llave extra para las Guaridas de jefes, las Piedras del despertar desaparecen (sus recompensas dan coronas) y se han quitado las antiguas opciones de desarrollador."
   }
 }
