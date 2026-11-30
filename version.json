@@ -2,10 +2,10 @@
   "code": 16,
   "name": "0.7.1",
   "notes": {
-    "en": "Small update: completing all daily quests now gives an extra Boss Lair key, Awakening Stones are gone (their rewards pay crowns), and the old developer options were removed.",
-    "nl": "Kleine update: alle dagelijkse opdrachten voltooien geeft nu een extra sleutel voor de Bazenholen, Ontwakingsstenen zijn verdwenen (hun beloningen geven kronen) en de oude ontwikkelaarsopties zijn verwijderd.",
-    "de": "Kleines Update: Wer alle täglichen Aufgaben schafft, bekommt jetzt einen zusätzlichen Schlüssel für die Bossverstecke, Erweckungssteine sind weg (ihre Belohnungen zahlen Kronen) und die alten Entwickleroptionen wurden entfernt.",
-    "fr": "Petite mise à jour : terminer toutes les quêtes du jour donne maintenant une clé de Repaire de boss en plus, les Pierres d'éveil disparaissent (leurs récompenses donnent des couronnes) et les anciennes options de développeur ont été retirées.",
-    "es": "Pequeña actualización: completar todas las misiones diarias ahora da una llave extra para las Guaridas de jefes, las Piedras del despertar desaparecen (sus recompensas dan coronas) y se han quitado las antiguas opciones de desarrollador."
+    "en": "Small update: completing all daily quests now gives an extra Boss Lair key, Awakening Stones are gone (their rewards pay crowns), and various small bugs were fixed.",
+    "nl": "Kleine update: alle dagelijkse opdrachten voltooien geeft nu een extra sleutel voor de Bazenholen, Ontwakingsstenen zijn verdwenen (hun beloningen geven kronen) en diverse kleine bugs zijn opgelost.",
+    "de": "Kleines Update: Wer alle täglichen Aufgaben schafft, bekommt jetzt einen zusätzlichen Schlüssel für die Bossverstecke, Erweckungssteine sind weg (ihre Belohnungen zahlen Kronen) und verschiedene kleine Fehler wurden behoben.",
+    "fr": "Petite mise à jour : terminer toutes les quêtes du jour donne maintenant une clé de Repaire de boss en plus, les Pierres d'éveil disparaissent (leurs récompenses donnent des couronnes) et divers petits bugs ont été corrigés.",
+    "es": "Pequeña actualización: completar todas las misiones diarias ahora da una llave extra para las Guaridas de jefes, las Piedras del despertar desaparecen (sus recompensas dan coronas) y se han corregido varios errores pequeños."
   }
 }
