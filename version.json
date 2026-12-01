@@ -1,11 +1,11 @@
 {
-  "code": 16,
-  "name": "0.7.1",
+  "code": 17,
+  "name": "0.7.2",
   "notes": {
-    "en": "Small update: completing all daily quests now gives an extra Boss Lair key, Awakening Stones are gone (their rewards pay crowns), and various small bugs were fixed.",
-    "nl": "Kleine update: alle dagelijkse opdrachten voltooien geeft nu een extra sleutel voor de Bazenholen, Ontwakingsstenen zijn verdwenen (hun beloningen geven kronen) en diverse kleine bugs zijn opgelost.",
-    "de": "Kleines Update: Wer alle täglichen Aufgaben schafft, bekommt jetzt einen zusätzlichen Schlüssel für die Bossverstecke, Erweckungssteine sind weg (ihre Belohnungen zahlen Kronen) und verschiedene kleine Fehler wurden behoben.",
-    "fr": "Petite mise à jour : terminer toutes les quêtes du jour donne maintenant une clé de Repaire de boss en plus, les Pierres d'éveil disparaissent (leurs récompenses donnent des couronnes) et divers petits bugs ont été corrigés.",
-    "es": "Pequeña actualización: completar todas las misiones diarias ahora da una llave extra para las Guaridas de jefes, las Piedras del despertar desaparecen (sus recompensas dan coronas) y se han corregido varios errores pequeños."
+    "en": "Boss Rush and the Raid are much harder, and the daily challenge and weekly Boss Rush pay crowns that grow with your keep. Buy buttons are now x1, x10, x100 and Max, remembered per screen. Plus small fixes.",
+    "nl": "Bazenstorm en de Raid zijn veel moeilijker, en de dagelijkse uitdaging en wekelijkse Bazenstorm geven kronen die meegroeien met je burcht. Koopknoppen zijn nu x1, x10, x100 en Max, per scherm onthouden. Plus kleine verbeteringen.",
+    "de": "Boss-Ansturm und Raid sind viel schwerer, und die tägliche Herausforderung und der wöchentliche Boss-Ansturm geben Kronen, die mit deiner Burg wachsen. Kaufknöpfe sind jetzt x1, x10, x100 und Max, pro Bildschirm gemerkt. Dazu kleine Korrekturen.",
+    "fr": "La Ruée des boss et le Raid sont bien plus difficiles, et le défi quotidien et la Ruée des boss hebdomadaire rapportent des couronnes qui grandissent avec ton fort. Boutons d'achat : x1, x10, x100 et Max, mémorisés par écran. Plus de petites corrections.",
+    "es": "La Avalancha de jefes y la Incursión son mucho más difíciles, y el desafío diario y la Avalancha semanal dan coronas que crecen con tu torreón. Botones de compra: x1, x10, x100 y Máx., recordados por pantalla. Además, pequeñas correcciones."
   }
 }
