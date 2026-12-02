@@ -1,11 +1,11 @@
 {
-  "code": 17,
-  "name": "0.7.2",
+  "code": 19,
+  "name": "0.7.3",
   "notes": {
-    "en": "Boss Rush and the Raid are much harder, and the daily challenge and weekly Boss Rush pay crowns that grow with your keep. Buy buttons are now x1, x10, x100 and Max, remembered per screen. Plus small fixes.",
-    "nl": "Bazenstorm en de Raid zijn veel moeilijker, en de dagelijkse uitdaging en wekelijkse Bazenstorm geven kronen die meegroeien met je burcht. Koopknoppen zijn nu x1, x10, x100 en Max, per scherm onthouden. Plus kleine verbeteringen.",
-    "de": "Boss-Ansturm und Raid sind viel schwerer, und die tägliche Herausforderung und der wöchentliche Boss-Ansturm geben Kronen, die mit deiner Burg wachsen. Kaufknöpfe sind jetzt x1, x10, x100 und Max, pro Bildschirm gemerkt. Dazu kleine Korrekturen.",
-    "fr": "La Ruée des boss et le Raid sont bien plus difficiles, et le défi quotidien et la Ruée des boss hebdomadaire rapportent des couronnes qui grandissent avec ton fort. Boutons d'achat : x1, x10, x100 et Max, mémorisés par écran. Plus de petites corrections.",
-    "es": "La Avalancha de jefes y la Incursión son mucho más difíciles, y el desafío diario y la Avalancha semanal dan coronas que crecen con tu torreón. Botones de compra: x1, x10, x100 y Máx., recordados por pantalla. Además, pequeñas correcciones."
+    "en": "The Royal Wheel, the day-7 daily chest and beating your Nemesis now give crowns that grow with your keep. Plus small fixes.",
+    "nl": "Het Koninklijk Rad, de dagelijkse kist op dag 7 en het verslaan van je aartsvijand geven nu kronen die meegroeien met je burcht. Plus kleine verbeteringen.",
+    "de": "Das Königliche Rad, die tägliche Truhe an Tag 7 und der Sieg über deine Nemesis geben jetzt Kronen, die mit deiner Burg wachsen. Dazu kleine Korrekturen.",
+    "fr": "La Roue royale, le coffre quotidien du jour 7 et la victoire sur ta Némésis donnent maintenant des couronnes qui grandissent avec ton fort. Plus de petites corrections.",
+    "es": "La Rueda Real, el cofre diario del día 7 y derrotar a tu Némesis ahora dan coronas que crecen con tu torreón. Además, pequeñas correcciones."
   }
 }
