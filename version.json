@@ -1,11 +1,11 @@
 {
-  "code": 19,
-  "name": "0.7.3",
+  "code": 20,
+  "name": "0.7.4",
   "notes": {
-    "en": "The Royal Wheel, the day-7 daily chest and beating your Nemesis now give crowns that grow with your keep. Plus small fixes.",
-    "nl": "Het Koninklijk Rad, de dagelijkse kist op dag 7 en het verslaan van je aartsvijand geven nu kronen die meegroeien met je burcht. Plus kleine verbeteringen.",
-    "de": "Das Königliche Rad, die tägliche Truhe an Tag 7 und der Sieg über deine Nemesis geben jetzt Kronen, die mit deiner Burg wachsen. Dazu kleine Korrekturen.",
-    "fr": "La Roue royale, le coffre quotidien du jour 7 et la victoire sur ta Némésis donnent maintenant des couronnes qui grandissent avec ton fort. Plus de petites corrections.",
-    "es": "La Rueda Real, el cofre diario del día 7 y derrotar a tu Némesis ahora dan coronas que crecen con tu torreón. Además, pequeñas correcciones."
+    "en": "The Back button now goes back to the previous screen, also during a battle. It only pauses the battle when no screen is open.",
+    "nl": "De terugknop gaat nu terug naar het vorige scherm, ook tijdens een gevecht. Hij pauzeert het gevecht alleen als er geen scherm open is.",
+    "de": "Die Zurück-Taste führt jetzt zum vorherigen Bildschirm, auch im Kampf. Sie pausiert den Kampf nur, wenn kein Bildschirm offen ist.",
+    "fr": "Le bouton Retour ramène maintenant à l'écran précédent, même en combat. Il ne met le combat en pause que si aucun écran n'est ouvert.",
+    "es": "El botón Atrás ahora vuelve a la pantalla anterior, también en batalla. Solo pausa la batalla si no hay ninguna pantalla abierta."
   }
 }
