@@ -1,11 +1,11 @@
 {
-  "code": 20,
-  "name": "0.7.4",
+  "code": 21,
+  "name": "0.7.5",
   "notes": {
-    "en": "The Back button now goes back to the previous screen, also during a battle. It only pauses the battle when no screen is open.",
-    "nl": "De terugknop gaat nu terug naar het vorige scherm, ook tijdens een gevecht. Hij pauzeert het gevecht alleen als er geen scherm open is.",
-    "de": "Die Zurück-Taste führt jetzt zum vorherigen Bildschirm, auch im Kampf. Sie pausiert den Kampf nur, wenn kein Bildschirm offen ist.",
-    "fr": "Le bouton Retour ramène maintenant à l'écran précédent, même en combat. Il ne met le combat en pause que si aucun écran n'est ouvert.",
-    "es": "El botón Atrás ahora vuelve a la pantalla anterior, también en batalla. Solo pausa la batalla si no hay ninguna pantalla abierta."
+    "en": "Weekly quests, the weekly push, Boss Rush and the Raid now start a new week on Monday instead of Sunday.",
+    "nl": "Wekelijkse opdrachten, de wekelijkse duw, Bazenstorm en de Raid beginnen nu op maandag aan een nieuwe week in plaats van op zondag.",
+    "de": "Wöchentliche Aufträge, der wöchentliche Vorstoß, Boss-Ansturm und der Raid starten die neue Woche jetzt am Montag statt am Sonntag.",
+    "fr": "Les quêtes hebdomadaires, la poussée hebdomadaire, la Ruée des boss et le Raid commencent maintenant la nouvelle semaine le lundi au lieu du dimanche.",
+    "es": "Las misiones semanales, el empuje semanal, la Avalancha de jefes y la Incursión empiezan ahora la nueva semana el lunes en lugar del domingo."
   }
 }
